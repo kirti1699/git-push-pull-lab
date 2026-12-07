@@ -1,1 +1,4 @@
-This is a new file
+This is a new file.
+
+Well this is a good start.
+Hope it will work.
